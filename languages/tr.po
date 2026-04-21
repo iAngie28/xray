@@ -1,0 +1,20 @@
+msgid "menu_xray_mode"
+msgstr "X-Ray Modu Ayarları"
+
+msgid "xray_mode_desc"
+msgstr "Anında arama yapmak için sözlük ve seçim menülerine bir 'X-Ray' düğmesi ekler."
+
+msgid "xray_mode_toggle"
+msgstr "X-Ray Seçim Modu"
+
+msgid "xray_enabled_label"
+msgstr "Etkin"
+
+msgid "xray_disabled_label"
+msgstr "Devre Dışı"
+
+msgid "no_data_prompt"
+msgstr "Bu kitap için X-Ray verisi bulunamadı. Şimdi AI'dan çekmek ister misiniz?"
+
+msgid "close"
+msgstr "Kapat"

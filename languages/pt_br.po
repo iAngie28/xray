@@ -1,0 +1,20 @@
+msgid "menu_xray_mode"
+msgstr "Ajustes do Modo X-Ray"
+
+msgid "xray_mode_desc"
+msgstr "Adiciona um botão 'X-Ray' aos menus de dicionário e seleção para consultas instantâneas."
+
+msgid "xray_mode_toggle"
+msgstr "Modo de Seleção X-Ray"
+
+msgid "xray_enabled_label"
+msgstr "Ativado"
+
+msgid "xray_disabled_label"
+msgstr "Desativado"
+
+msgid "no_data_prompt"
+msgstr "Não foram encontrados dados de X-Ray para este livro. Deseja obter da IA agora?"
+
+msgid "close"
+msgstr "Fechar"
